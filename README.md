@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Zeynep Çelik, Software Engineer: Full-Stack Development, Web Design, Mobile Frontend" width="100%">
+  <img src="assets/banner.svg" alt="Zeynep Çelik, Software Engineer: Full-Stack Development, Web and Mobile Frontend" width="100%">
 </p>
 
 ### About Me
 
-I am a Software Engineering student at Fırat University (2024 – 2028). I work across the full stack, with a focus on web design and mobile frontend development. My projects include mobile and web interfaces, desktop applications on PostgreSQL, web automation and data dashboards.
+I am a Software Engineering student at Fırat University (2024 – 2028). I work across the full stack, with a focus on web and mobile frontend development. My projects include mobile and web interfaces, desktop applications on PostgreSQL, web automation and data dashboards.
 
 In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Teknokent, where I worked on two Python projects covering data collection and analysis.
 
@@ -158,7 +158,7 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
 
 ### Interests
 
-Web Design · Mobile Frontend · Full-Stack Development · Software Architecture · Database Management · Algorithm Design
+Web & Mobile Frontend · Full-Stack Development · Software Architecture · Database Management · Algorithm Design
 
 <img src="assets/divider.svg" alt="" width="100%">
 
