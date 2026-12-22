@@ -117,26 +117,6 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
       <sub>Python · Streamlit · scikit-learn · Gensim · Plotly</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Zeyneppceelik/acarindex-article-scraper"><img src="assets/projects/acarindex-scraper.png" alt="Article records stored in SQLite" width="100%"></a>
-      <br><br>
-      <a href="https://github.com/Zeyneppceelik/acarindex-article-scraper"><b>Acarindex Article Scraper</b></a>
-      <br>
-      Automation that crawls journal archives, collects article metadata and PDFs, and saves them to a database.
-      <br><br>
-      <sub>Python · Selenium · SQLite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Zeyneppceelik/YMH219-ChatApp"><img src="assets/projects/chat-app.png" alt="Chat server window" width="100%"></a>
-      <br><br>
-      <a href="https://github.com/Zeyneppceelik/YMH219-ChatApp"><b>TCP Chat App</b></a>
-      <br>
-      Client-server chat with multiple clients, private messages, and asynchronous, thread-safe networking.
-      <br><br>
-      <sub>C# · .NET 8 · Windows Forms · TCP sockets</sub>
-    </td>
-  </tr>
 
   <!-- YENİ PROJE EKLEME: Aşağıdaki satırı kopyalayıp bu yorumun dışına yapıştırın ve büyük harfli alanları doldurun.
   <tr>
@@ -156,6 +136,8 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
 
 **More projects**
 
+- [Acarindex Article Scraper](https://github.com/Zeyneppceelik/acarindex-article-scraper): crawls journal archives and saves article metadata and PDFs to a database (Python, Selenium, SQLite)
+- [TCP Chat App](https://github.com/Zeyneppceelik/YMH219-ChatApp): client-server chat with multiple clients and private messages (C#, TCP sockets)
 - [HiveCity](https://github.com/Zeyneppceelik/hivecity): responsive event website designed and built as a team (HTML, CSS, JavaScript)
 - [Face Recognition](https://github.com/Zeyneppceelik/YMH219-FaceRecognition): face detection and recognition desktop app (C#, OpenCV)
 - [Speech–Text Converter](https://github.com/Zeyneppceelik/YMH219-SpeechApp): text-to-speech and offline speech recognition (C#, Vosk)
