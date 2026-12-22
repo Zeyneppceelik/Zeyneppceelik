@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Zeynep Çelik, Software Engineering Student at Fırat University" width="100%">
+  <img src="assets/banner.svg" alt="Zeynep Çelik, Software Engineer: Full-Stack Development, Web Design, Mobile Frontend" width="100%">
 </p>
 
 ### About Me
@@ -40,6 +40,7 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
   <img src="assets/icons/dotnetcore.svg" alt=".NET" width="72" height="72">
   <img src="assets/icons/entityframeworkcore.svg" alt="EF Core" width="72" height="72">
   <img src="assets/icons/fastapi.svg" alt="FastAPI" width="72" height="72">
+  <img src="assets/icons/sqlalchemy.svg" alt="SQLAlchemy" width="72" height="72">
   <img src="assets/icons/streamlit.svg" alt="Streamlit" width="72" height="72">
   <img src="assets/icons/pandas.svg" alt="pandas" width="72" height="72">
   <img src="assets/icons/scikitlearn.svg" alt="scikit-learn" width="72" height="72">
@@ -51,6 +52,7 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
   <img src="assets/icons/postgresql.svg" alt="PostgreSQL" width="72" height="72">
   <img src="assets/icons/sqlite.svg" alt="SQLite" width="72" height="72">
   <img src="assets/icons/docker.svg" alt="Docker" width="72" height="72">
+  <img src="assets/icons/pytest.svg" alt="pytest" width="72" height="72">
   <img src="assets/icons/git.svg" alt="Git" width="72" height="72">
   <img src="assets/icons/github.svg" alt="GitHub" width="72" height="72">
 </p>
@@ -84,6 +86,17 @@ In summer 2026 I completed my internship at Narveri Teknoloji A.Ş. in Fırat Te
 ### Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Zeyneppceelik/smart-step"><img src="assets/projects/smart-step.png" alt="Smart Step on desktop and mobile" width="100%"></a>
+      <br><br>
+      <a href="https://github.com/Zeyneppceelik/smart-step"><b>Smart Step</b></a>
+      <br>
+      Smart daily life assistant for mobile and web. Tracks tasks, items to carry, routines and product expiry dates, and adapts its reminders to the user's habits.
+      <br><br>
+      <sub>React Native · Expo · TypeScript · FastAPI · SQLAlchemy · PostgreSQL · Docker</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Zeyneppceelik/VetKlinik-Otomasyonu"><img src="assets/projects/vetklinik.png" alt="VetKlinik dashboard" width="100%"></a>
@@ -171,8 +184,5 @@ Web Design · Mobile Frontend · Full-Stack Development · Software Architecture
 
 <p>
   <a href="https://www.linkedin.com/in/zeynep-%C3%A7elik-81b542346/"><img src="assets/linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="mailto:zeynepcelik483@gmail.com"><img src="assets/email.svg" alt="E-mail" height="40"></a>
 </p>
-
-<!-- E-POSTA EKLEME: EPOSTA_ADRESINIZ yazan yeri değiştirip bu satırı yukarıdaki LinkedIn satırının altına taşıyın.
-  <a href="mailto:EPOSTA_ADRESINIZ"><img src="assets/email.svg" alt="E-mail" height="40"></a>
--->
